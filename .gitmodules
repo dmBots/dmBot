@@ -238,26 +238,6 @@
 	url = https://github.com/dmBots/wheel-legged.git
 	branch = main
 
-[submodule "SDK/Module Communication SDK/DM_DeviceSDK"]
-	path = SDK/Module Communication SDK/DM_DeviceSDK
-	url = https://github.com/dmBots/dm-device-sdk.git
-	branch = master
-
-[submodule "SDK/Module Communication SDK/gs_usb_drives"]
-	path = SDK/Module Communication SDK/gs_usb_drives
-	url = https://github.com/dmBots/gs-usb-drivers.git
-	branch = main
-
-[submodule "SDK/Motor Control Examples"]
-	path = SDK/Motor Control Examples
-	url = https://github.com/dmBots/motor-control-routine.git
-	branch = master
-
-[submodule "SDK/Motor SDK"]
-	path = SDK/Motor SDK
-	url = https://github.com/dmBots/motor-sdk.git
-	branch = main
-
 [submodule "Tools and Host Software/Motor Debugging Tool"]
 	path = Tools and Host Software/Motor Debugging Tool
 	url = https://github.com/dmBots/motor-debugging-tool.git
@@ -274,4 +254,20 @@
 [submodule "Motor Products/Hub Motors/DM-H65"]
 	path = Motor Products/Hub Motors/DM-H65
 	url = https://github.com/dmBots/H65-1EC.git
+	branch = master
+[submodule "SDK/模块通信SDK/DM_DeviceSDK"]
+	path = SDK/模块通信SDK/DM_DeviceSDK
+	url = https://github.com/dmBots/dm-device-sdk.git
+	branch = master
+[submodule "SDK/模块通信SDK/gs_usb_drives"]
+	path = SDK/模块通信SDK/gs_usb_drives
+	url = https://github.com/dmBots/gs-usb-drivers.git
+	branch = main
+[submodule "SDK/电机控制SDK/V1/电机SDK"]
+	path = SDK/电机控制SDK/V1/电机SDK
+	url = https://github.com/dmBots/motor-sdk.git
+	branch = main
+[submodule "SDK/电机控制SDK/V1/电机控制例程"]
+	path = SDK/电机控制SDK/V1/电机控制例程
+	url = https://github.com/dmBots/motor-control-routine.git
 	branch = master

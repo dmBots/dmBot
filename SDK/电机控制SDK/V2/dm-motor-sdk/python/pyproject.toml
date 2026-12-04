@@ -1,0 +1,5 @@
+# 只声明构建依赖；元数据在 setup.py（兼容 setuptools 59，工业离线环境可直接
+# `pip wheel . --no-build-isolation`）。
+[build-system]
+requires = ["setuptools>=59", "wheel"]
+build-backend = "setuptools.build_meta"
