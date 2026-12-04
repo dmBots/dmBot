@@ -271,3 +271,7 @@
 	path = SDK/电机控制SDK/V1/电机控制例程
 	url = https://github.com/dmBots/motor-control-routine.git
 	branch = master
+[submodule "SDK/电机控制SDK/V2/dm-motor-sdk"]
+	path = SDK/电机控制SDK/V2/dm-motor-sdk
+	url = https://github.com/dmBots/dm-motor-sdk.git
+	branch = master

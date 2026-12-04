@@ -1,3 +1,0 @@
-# 本 demo 只使用 Python 标准库 + dmc_sdk（纯 ctypes）。
-# dmc_sdk 由 dm-motor-sdk 交付包的 share/python/*.whl 或源码树提供，
-# 不需要从 PyPI 安装第三方依赖。
