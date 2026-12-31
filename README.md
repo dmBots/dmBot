@@ -6,8 +6,8 @@ This repository is the public entry point for DAMIAO materials. The network `01_
 
 ## Downloads
 
-- [2026 DAMIAO Product Selection Guide.pdf](2026%20DAMIAO%20Product%20Selection%20Guide.pdf)
-- [2026 DAMIAO Product Selection Manual.pdf](2026%20DAMIAO%20Product%20Selection%20Manual.pdf)
+- [2026-Damiao Technology- Selection Guide-2026-10-28.pdf](2026-Damiao%20Technology-%20Selection%20Guide-2026-10-28.pdf)
+- [2026-Damiao Technology-Product Selection Manual-2026-10-28.pdf](2026-Damiao%20Technology-Product%20Selection%20Manual-2026-10-28.pdf)
 
 ## Start Here
 
